@@ -3,7 +3,8 @@
 Django REST Framework backend for the 5×5 Warehouse Management System.
 
 - API Repository: https://github.com/SanojYadav17/Warehouse-Management-System-API
-- UI Repository & Primary Documentation: https://github.com/SanojYadav17/Warehouse-Management-System-UI
+- UI Repository: https://github.com/SanojYadav17/Warehouse-Management-System-UI
+- Primary Documentation: See `README.md`, `DESIGN.md`, and `AI_USAGE.md` in the UI repository root.
 
 ## Supported Runtime
 
